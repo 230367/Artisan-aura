@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Aura - Handcrafted Jewelry</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">Artisan Aura</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li class="dropdown">
+                <a href="#collections" class="dropbtn">Collections <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="products.html?category=rings">Rings</a>
+                    <a href="products.html?category=earrings">Ceramic earrings</a>
+                    <a href="products.html?category=bracelets">Bracelet</a>
+                    <a href="products.html?category=ceramic-pendant">Ceramic Pendant</a>
+                    
+
+                </div>
+            </li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#" class="search-icon"><i class="fas fa-search"></i></a>
+            <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+        </div>
+        <div class="auth-buttons">
+            <button class="btn-signin">Sign In</button>
+            <button class="btn-signup">Sign Up</button>
+        </div>
+        <div class="hamburger">
+            <span></span> 
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+  
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Adorn Yourself in Artistry</h1>
+            <p>Each piece lovingly handcrafted by master artisans, carrying the warmth of human hands</p>
+            <a href="#collections" class="btn-hero">Explore Collections</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://i.pinimg.com/736x/86/ed/ab/86edab9fb7b21c189df2c1351b2e1331.jpg" alt="Handmade Jewelry">
+        </div>
+    </section>
+
+   
+    <section id="collections" class="categories">
+        <h2 class="section-title">Our Collections</h2>
+<div class="category-grid">
+            <div class="category-card">
+                <a href="products.html?category=rings">
+                    <img src="https://i.pinimg.com/1200x/4e/a8/cc/4ea8ccb202dc98d6ab8310bdb3799502.jpg" alt="Handmade Rings">
+                    <div class="category-info">
+                        <h3>Handcrafted Rings</h3>
+                        <span class="category-link">Discover</span>
+                    </div>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="products.html?category=ceramic-pendant">
+                    <img src="https://i.pinimg.com/1200x/ad/6e/a4/ad6ea48cacf4f559b169cbcb3e54ff7e.jpg" alt="Artisan Necklaces">
+                    <div class="category-info">
+                        <h3>Artisan Necklaces</h3>
+                        <span class="category-link">Discover</span>
+                    </div>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="products.html?category=bracelets">
+                    <img src="https://i.pinimg.com/1200x/5a/dc/56/5adc5620c4fb8433ec0b0a1a732361fb.jpg" alt="Handmade Bracelets">
+                    <div class="category-info">
+                        <h3>Handmade Bracelets</h3>
+                        <span class="category-link">Discover</span>
+                    </div>
+                </a>
+            </div>
+            <div class="category-card">
+                <a href="products.html?category=earrings">
+                    <img src="https://i.pinimg.com/736x/42/24/9b/42249b431ce851850286db7cdcc103f2.jpg" alt="Artisan Earrings">
+                    <div class="category-info">
+                        <h3>Artisan Earrings</h3>
+                        <span class="category-link">Discover</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="featured-products">
+        <h2 class="section-title">Featured Pieces</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/1200x/6a/3e/7a/6a3e7a353d86c84fecd82675d6ee47c3.jpg" alt="Hammered Gold Ring">
+                    <span class="badge">New</span>
+                </div>
+                <div class="product-info">
+                    <h3>Diy Clay rings</h3>
+                    <p class="product-price"><span class="original-price">2500</span> 1899</p>
+                    <button class="btn-add-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/736x/91/70/78/9170788b8c8dd8d792de1bd0d76d5ccf.jpg" alt="Boho Pendant Necklace">
+                </div>
+                <div class="product-info">
+                    <h3>Ceramic Pendant Necklace</h3>
+                    <p class="product-price">1450</p>
+                    <button class="btn-add-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/736x/1d/84/0a/1d840a6f6ab49500590d9bf7df42f83f.jpg" alt="Woven Cuff Bracelet">
+                    <span class="badge sale">Bestseller</span>
+                </div>
+                <div class="product-info">
+                    <h3>Woven Cuff Bracelet</h3>
+                    <p class="product-price"><span class="original-price">1600</span> 999</p>
+                    <button class="btn-add-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.pinimg.com/736x/7e/87/26/7e87268f6c90bbcfb2a2a5106e4662cc.jpg" alt="Moonstone Drop Earrings">
+                </div>
+                <div class="product-info">
+                    <h3> Drop Earrings</h3>
+                    <p class="product-price">2500</p>
+                    <button class="btn-add-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="https://i.pinimg.com/1200x/91/e4/96/91e496ca9cc796df47ff34ad38a274a0.jpg" alt="Craftsmanship">
+            </div>
+            <div class="about-content">
+                <h2>The Art of Handcrafting</h2>
+                <p>At Artisan Aura, we believe jewelry is more than adornment—it's a story woven in silver and gold. Each piece in our collection is meticulously handcrafted by skilled artisans who pour their passion and expertise into every detail.</p>
+                <p class="quote">"In every handcrafted piece, you will find the heartbeat of the artisan."</p>
+                <ul class="about-features">
+                    <li><i class="fas fa-hands"></i> 100% Handcrafted with Love</li>
+                    <li><i class="fas fa-leaf"></i> Ethical & Sustainable Materials</li>
+                    <li><i class="fas fa-gem"></i> Natural Gemstones</li>
+                    <li><i class="fas fa-heart"></i> Made with Purpose</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Join Our Creative Circle</h2>
+            <p>Subscribe to receive inspiration, behind-the-scenes stories, and exclusive offers</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+   
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Artisan Aura</h3>
+                <p>Celebrating the beauty of handcrafted jewelry and the artisans who create them.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-etsy"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Air University Islamabad</p>
+                <p><i class="fas fa-phone"></i> 230367</p>
+                <p><i class="fas fa-envelope"></i> 230367@students.au.edu.pk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Artisan Aura. All rights reserved. Handmade with ❤️</p>
+        </div>
+    </footer>
+</body>
+</html>
+

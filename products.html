@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Artisan Aura</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">Artisan Aura</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="#collections" class="dropbtn">Collections <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="products.html?category=rings">Ring</a>
+                    <a href="products.html?category=earrings">Earrings</a>
+                    <a href="products.html?category=bracelets">Bracelet</a>
+                    <a href="products.html?category=ceramic-pendant">Ceramic Pendant</a>
+                </div>
+            </li>
+            <li><a href="index.html#about">Our Story</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="#" class="search-icon"><i class="fas fa-search"></i></a>
+            <a href="#" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count">3  </span></a>
+        </div>
+        <div class="auth-buttons">
+            <button class="btn-signin">Sign In</button>
+            <button class="btn-signup">Sign Up</button>
+        </div>
+        <div class="hamburger">
+            <span></span> 
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+   
+    <section class="products-header">
+        <div class="products-header-content">
+            <h1 id="category-title">All Products</h1>
+            <p>Explore our handcrafted collection</p>
+        </div>
+    </section>
+
+   
+    <section class="products-section">
+        <div class="product-grid" id="products-grid">
+           
+        </div>
+    </section>
+
+    
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Artisan Aura</h3>
+                <p>Celebrating the beauty of handcrafted jewelry and the artisans who create them.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                    <a href="#"><i class="fab fa-etsy"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#collections">Collections</a></li>
+                    <li><a href="index.html#about">Our Story</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Get in Touch</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Air University Islamabad</p>
+                <p><i class="fas fa-phone"></i> 230367</p>
+                <p><i class="fas fa-envelope"></i> 230367@students.au.edu.pk</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Artisan Aura. All rights reserved. Handmade with ❤️</p>
+        </div>
+    </footer>
+
+    <script>
+       
+        const products = {
+            rings: [
+                { name: "Diy Clay Ring", price: 1899, originalPrice: 2500, image: "https://i.pinimg.com/1200x/6a/3e/7a/6a3e7a353d86c84fecd82675d6ee47c3.jpg", badge: "New" },
+                { name: "Hammered Gold Ring", price: 3200, image: "https://i.pinimg.com/736x/14/03/79/1403797493238b0a763ba68bf8f07f3c.jpg" },
+                { name: "Pearl Signet Ring", price: 2100, image: "https://i.pinimg.com/736x/44/9c/75/449c75a392d8de6d27179da00c1c1b2f.jpg" },
+                { name: "Boho Stacking Rings", price: 1500, image: "https://i.pinimg.com/736x/5c/1c/4d/5c1c4d4db27f10746d65d598cd8061df.jpg" }
+            ],
+            earrings: [
+                { name: "Moonstone Drop Earrings", price: 2500, image: "https://i.pinimg.com/736x/7e/87/26/7e87268f6c90bbcfb2a2a5106e4662cc.jpg" },
+                { name: "Pearl Stud Earrings", price: 1800, image: "https://i.pinimg.com/1200x/ff/a2/30/ffa230faec70102f3034050b4fec3512.jpg" },
+                { name: "Golden Hoop Earrings", price: 2200, image: "https://i.pinimg.com/736x/19/5a/bf/195abfb7d5f403e98dee258cacc562db.jpg" },
+                { name: "Crystal Drop Earrings", price: 1950, image: "https://i.pinimg.com/1200x/7b/8d/96/7b8d9615005b6323b589133bfec4817d.jpg" }
+            ],
+            bracelets: [
+                { name: "Woven Cuff Bracelet", price: 999, originalPrice: 1600, image: "https://i.pinimg.com/736x/1d/84/0a/1d840a6f6ab49500590d9bf7df42f83f.jpg", badge: "Bestseller" },
+                { name: "Beaded Charm Bracelet", price: 1200, image: "https://i.pinimg.com/1200x/ee/b0/99/eeb099259863a98a71658ac686c18108.jpg" },
+                { name: "Gold Link Bracelet", price: 2800, image: "https://i.pinimg.com/1200x/5a/dc/56/5adc5620c4fb8433ec0b0a1a732361fb.jpg" },
+                { name: "Leather Wrap Bracelet", price: 890, image: "https://i.pinimg.com/1200x/1f/ba/d4/1fbad4a379aaaa06503bc195518d363a.jpg" }
+            ],
+            "ceramic-pendant": [
+                { name: "Ceramic Pendant Necklace", price: 1450, image: "https://i.pinimg.com/736x/91/70/78/9170788b8c8dd8d792de1bd0d76d5ccf.jpg" },
+                { name: "Handmade Clay Pendant", price: 1800, image: "https://i.pinimg.com/1200x/91/e4/96/91e496ca9cc796df47ff34ad38a274a0.jpg" },
+                { name: "Artisan Ceramic Pendant", price: 2100, image: "https://i.pinimg.com/736x/38/62/49/38624981fbac099e4159923cbaa97381.jpg" },
+                { name: "Boho Ceramic Necklace", price: 1650, image: "https://i.pinimg.com/736x/30/11/4c/30114c7409b3a9a974ec51c5aa2e3c78.jpg" }
+            ]
+        };
+
+      
+        const urlParams = new URLSearchParams(window.location.search);
+        const category = urlParams.get('category');
+
+       
+        const productsGrid = document.getElementById('products-grid');
+        const categoryTitle = document.getElementById('category-title');
+
+        let categoryName = "All Products";
+        let filteredProducts = [];
+
+        if (category && products[category]) {
+            categoryName = category.replace('-', ' ').replace(/\b\w/g, l => l.toUpperCase());
+            filteredProducts = products[category];
+        } else {
+            
+            categoryName = "All Products";
+            filteredProducts = [...products.rings, ...products.earrings, ...products.bracelets, ...products["ceramic-pendant"]];
+        }
+
+        categoryTitle.textContent = categoryName;
+
+        
+        filteredProducts.forEach(product => {
+            const productCard = document.createElement('div');
+            productCard.className = 'product-card';
+            
+            let badgeHTML = '';
+            if (product.badge) {
+                badgeHTML = `<span class="badge ${product.badge === 'Bestseller' ? 'sale' : ''}">${product.badge}</span>`;
+            }
+            
+            let priceHTML = '';
+            if (product.originalPrice) {
+                priceHTML = `<p class="product-price"><span class="original-price">${product.originalPrice}</span> ${product.price}</p>`;
+            } else {
+                priceHTML = `<p class="product-price">${product.price}</p>`;
+            }
+
+            productCard.innerHTML = `
+                <div class="product-image">
+                    <img src="${product.image}" alt="${product.name}">
+                    ${badgeHTML}
+                </div>
+                <div class="product-info">
+                    <h3>${product.name}</h3>
+                    ${priceHTML}
+                    <button class="btn-add-cart">Add to Cart</button>
+                </div>
+            `;
+            productsGrid.appendChild(productCard);
+        });
+    </script>
+</body>
+</html>
+
